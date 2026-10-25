@@ -7,6 +7,11 @@
 - [English: Start here](Start-Here)
 - [العربية: ابدأ من هنا](ابدأ-من-هنا)
 
+## Browse by discipline
+
+- [English directory: Browse by Discipline](Browse-by-Discipline)
+- [الفهرس العربي: التصفح حسب التخصص](التصفح-حسب-التخصص)
+
 ## Browse the collection
 
 - [Framework catalog (CSV)](https://github.com/mahmoudabdelnaby1/mena-ai-marketing-frameworks/blob/main/task-frameworks/FRAMEWORK-CATALOG.csv)
